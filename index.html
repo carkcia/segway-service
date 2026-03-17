@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Segway Katalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="ust-bar" style="display: flex; justify-content: center; align-items: center; background-color: black; padding: 10px 0;">
+        <img src="segway-logo.png" class="logo" onclick="location.reload()" style="cursor: pointer; height: 30px;">
+    </div>
+
+    <div class="ana-konteynir">
+        <div id="ana-menu" class="container" style="display: flex; flex-direction: column; align-items: center; justify-content: center;">
+            <h1 style="text-align: center; margin-top: 50px;">SERVİS PANELİ</h1>
+            <div style="display: flex; flex-direction: row; justify-content: center; gap: 20px; padding: 20px; flex-wrap: wrap;">
+                <button onclick="kategoriSec('patlak-semalar')" style="padding: 40px; font-size: 20px; cursor: pointer; min-width: 200px;">Patlak Şemalar</button>
+                <button onclick="kategoriSec('hata-kodlari')" style="padding: 40px; font-size: 20px; cursor: pointer; min-width: 200px;">Hata Kodları</button>
+                <button onclick="kategoriSec('after-sales')" style="padding: 40px; font-size: 20px; cursor: pointer; min-width: 200px;">After Sales APP</button>
+                <button onclick="kategoriSec('stok')" style="padding: 40px; font-size: 20px; cursor: pointer; min-width: 200px;">Stok</button>
+            </div>
+        </div>
+
+        <div id="model-secim-alani" style="display: none; text-align: center; padding: 20px;">
+            <button onclick="anaMenuyeDon()" style="margin-bottom: 20px; cursor: pointer; padding: 10px 20px;">← Ana Menüye Dön</button>
+            <div id="model-listesi" style="display: flex; justify-content: center; gap: 15px; flex-wrap: wrap;"></div>
+        </div>
+
+        <div id="katalog-alani" class="katalog-ekrani" style="display:none;">
+            <div class="sol-menu">
+                <button onclick="modelSecimeDon()" class="geri-btn">← Modeller</button>
+                <div id="butonlar" class="alt-baslik-listesi"></div>
+            </div>
+
+            <div class="orta-resim">
+                <img id="buyuk-resim" src="">
+            </div>
+
+            <div class="sag-liste">
+                <table>
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">No</th>
+                            <th style="width: 35%;">Kod</th>
+                            <th style="width: 55%;">Parça Adı</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablo-body"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

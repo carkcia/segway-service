@@ -1,0 +1,120 @@
+/* Genel Ayarlar */
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+    background-color: #f0f2f5; 
+}
+
+/* Katalog Ana Konteynır */
+.katalog-ekrani {
+    display: flex;
+    height: 92vh; /* Ekranın neredeyse tamamını kaplar */
+    gap: 10px;
+    padding: 10px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+/* 1. SOL PANEL: Küçük Butonlar */
+.sol-menu {
+    flex: 0 0 160px; /* Sabit dar genişlik */
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-right: 2px solid #eee;
+    padding-right: 10px;
+    overflow-y: auto;
+}
+
+.alt-baslik-listesi {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.alt-baslik-listesi button {
+    padding: 10px;
+    font-size: 12px; /* Yazılar küçültüldü */
+    text-align: left;
+    cursor: pointer;
+    border: 1px solid #ddd;
+    background: #f8f9fa;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.alt-baslik-listesi button:hover {
+    background: #e9ecef;
+    border-color: #bbb;
+}
+
+/* 2. ORTA PANEL: Büyük Resim */
+.orta-resim {
+    flex: 2.5; /* Resmi en geniş alan yapıyoruz */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.orta-resim img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain; /* Resim bozulmadan sığar */
+}
+
+/* 3. SAĞ PANEL: Sıkıştırılmış Liste */
+.sag-liste {
+    flex: 1.2; /* Listeyi biraz daha daralttık */
+    overflow-y: auto;
+    border-left: 2px solid #eee;
+    padding-left: 10px;
+}
+
+.sag-liste table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11px; /* Yazılar iyice sıkıştırıldı */
+}
+
+.sag-liste th {
+    background: #222;
+    color: white;
+    padding: 8px 4px;
+    position: sticky;
+    top: 0; /* Başlıklar aşağı kaysa da sabit kalır */
+    text-align: left;
+}
+
+.sag-liste td {
+    padding: 6px 4px;
+    border-bottom: 1px solid #eee;
+    line-height: 1.1;
+    color: #333;
+}
+
+.sag-liste tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Geri Butonu Özel Stili */
+.geri-btn {
+    background: #dc3545 !important;
+    color: white !important;
+    border: none !important;
+    margin-bottom: 15px;
+    text-align: center !important;
+}
+
+/* Diğer Menü Butonları (Giriş Ekranı İçin) */
+.container button {
+    padding: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+}
